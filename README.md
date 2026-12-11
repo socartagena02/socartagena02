@@ -30,4 +30,5 @@ I am a **Computer Engineer** focused on **Full-Stack Development**. I build scal
 ---
 ### Reach me
 * **LinkedIn:** [linkedin.com/in/sofía-cartagena-ti](https://www.linkedin.com/in/sof%C3%ADa-cartagena-ti)
+* **Portfolio:** [sofia-cartagena.netlify.app/](https://sofia-cartagena.netlify.app/)
 * Feel free to connect or reach out for **Full-Stack** or **Computer Engineering** roles!
